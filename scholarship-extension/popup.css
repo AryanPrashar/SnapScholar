@@ -1,0 +1,66 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  width: 350px;
+  padding: 15px;
+  margin: 0;
+  background-color: #f9fafb;
+  color: #111827;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 18px;
+  text-align: center;
+}
+
+label {
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  display: block;
+}
+
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 8px;
+  font-family: inherit;
+  font-size: 13px;
+  resize: vertical;
+}
+
+#profile { height: 80px; margin-bottom: 15px; }
+#result { height: 150px; margin-bottom: 15px; background-color: #f3f4f6; }
+
+button {
+  width: 100%;
+  background-color: #10b981; /* Trustworthy Green */
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 10px;
+  transition: background-color 0.2s;
+}
+
+button:hover { background-color: #059669; }
+button:disabled { background-color: #9ca3af; cursor: not-allowed; }
+
+.secondary-btn {
+  background-color: #3b82f6; /* Action Blue */
+}
+.secondary-btn:hover { background-color: #2563eb; }
+
+#status {
+  font-size: 12px;
+  text-align: center;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #ef4444; /* Red for errors */
+}
+.loading { color: #f59e0b !important; } /* Orange for loading */
+.success { color: #10b981 !important; } /* Green for success */

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h2>🎓 AI Auto-Applier</h2>
+  
+  <label for="profile">Your Master Profile (GPA, Major, Hardships, Goals):</label>
+  <textarea id="profile" placeholder="E.g., I am a 17yo CS major with an 85% average. I volunteer at a food bank. I struggle with ADHD but overcame it..."></textarea>
+  
+  <button id="generateBtn">Generate Essay from Highlighted Text</button>
+  
+  <div id="status"></div>
+  
+  <label for="result">Generated Essay:</label>
+  <textarea id="result" placeholder="Your essay will appear here..." readonly></textarea>
+  
+  <button id="copyBtn" class="secondary-btn">Copy to Clipboard</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>
